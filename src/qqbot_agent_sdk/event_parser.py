@@ -203,6 +203,7 @@ class EventParser:
     _EVENT_HANDLERS: ClassVar[Dict[str, Any]] = {
         EventType.C2C_MESSAGE_CREATE: _parse_c2c.__func__,  # type: ignore[attr-defined]
         EventType.GROUP_AT_MESSAGE_CREATE: _parse_group.__func__,  # type: ignore[attr-defined]
+        EventType.GROUP_MESSAGE_CREATE: _parse_group.__func__,  # type: ignore[attr-defined]
         EventType.GUILD_MESSAGE_CREATE: _parse_guild.__func__,  # type: ignore[attr-defined]
         EventType.GUILD_AT_MESSAGE_CREATE: _parse_guild.__func__,  # type: ignore[attr-defined]
         EventType.DIRECT_MESSAGE_CREATE: _parse_dm.__func__,  # type: ignore[attr-defined]
